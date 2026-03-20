@@ -1,0 +1,41 @@
+# R project files
+.Rproj.user/
+.Rhistory
+.Rdata
+.httr-oauth
+.DS_Store
+
+# Package build artifacts
+*.tar.gz
+*.Rcheck/
+man/*.Rd
+
+# Shiny logs
+*.log
+shiny-app.log
+
+# IDE
+.vscode/
+.idea/
+*.Rproj
+
+# Environment
+.Renviron
+.env
+
+# Docker
+docker-compose.override.yml
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Data (keep sample, ignore large datasets)
+data/*.rds
+data/*.sqlite
+data/*.db
+!data/sample_trades.csv
+
+# Coverage
+covr/
+*.gcov

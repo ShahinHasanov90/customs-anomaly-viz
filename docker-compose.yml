@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  shiny-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: customs-anomaly-viz
+    ports:
+      - "3838:3838"
+    volumes:
+      - ./data:/srv/shiny-server/data
+    environment:
+      - SHINY_LOG_STDERR=1
+    restart: unless-stopped
+    depends_on:
+      - db
+    networks:
+      - customs-net
+
+  db:
+    image: postgres:16-alpine
+    container_name: customs-db
+    environment:
+      POSTGRES_DB: customs_trade
+      POSTGRES_USER: customs_user
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-changeme}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - customs-net
+
+volumes:
+  pgdata:
+
+networks:
+  customs-net:
+    driver: bridge
