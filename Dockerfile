@@ -1,7 +1,7 @@
 FROM rocker/shiny:4.3.2
 
 LABEL maintainer="Shahin Hasanov"
-LABEL description="Customs Anomaly Visualization Dashboard"
+LABEL description="Trade Anomaly Visualization Dashboard"
 
 # Install system dependencies
 RUN apt-get update && apt-get install -y \

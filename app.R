@@ -1,4 +1,4 @@
-#' Customs Anomaly Visualization Dashboard
+#' Trade Anomaly Visualization Dashboard
 #'
 #' Main Shiny application providing interactive trade anomaly analysis
 #' with multi-dimensional scatter plots, time series, geographic heatmaps,
@@ -25,7 +25,7 @@ ui <- dashboardPage(
   skin = "blue",
 
   dashboardHeader(
-    title = "Customs Anomaly Viz",
+    title = "Trade Anomaly Viz",
     titleWidth = 250
   ),
 

@@ -1,13 +1,13 @@
-Package: customs.anomaly.viz
-Title: Customs Anomaly Visualization Dashboard
+Package: trade.anomaly.viz
+Title: Trade Anomaly Visualization Dashboard
 Version: 0.1.0
 Authors@R:
     person("Shahin", "Hasanov", role = c("aut", "cre"),
            email = "shahin@example.com")
-Description: Interactive R Shiny dashboard for visualizing trade anomalies
-    in customs data. Provides multi-dimensional scatter plots, time series
+Description: Interactive R Shiny dashboard for visualizing anomalies
+    in trade data. Provides multi-dimensional scatter plots, time series
     anomaly highlighting, geographic risk heatmaps, and drill-down entity
-    analysis for trade risk analytics and customs fraud detection.
+    analysis for trade risk analytics and fraud detection.
 License: Apache License (>= 2)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

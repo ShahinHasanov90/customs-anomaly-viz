@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: customs-anomaly-viz
+    container_name: trade-anomaly-viz
     ports:
       - "3838:3838"
     volumes:
@@ -16,14 +16,14 @@ services:
     depends_on:
       - db
     networks:
-      - customs-net
+      - trade-net
 
   db:
     image: postgres:16-alpine
-    container_name: customs-db
+    container_name: trade-db
     environment:
-      POSTGRES_DB: customs_trade
-      POSTGRES_USER: customs_user
+      POSTGRES_DB: trade_data
+      POSTGRES_USER: trade_user
       POSTGRES_PASSWORD: ${DB_PASSWORD:-changeme}
     ports:
       - "5432:5432"
@@ -31,11 +31,11 @@ services:
       - pgdata:/var/lib/postgresql/data
     restart: unless-stopped
     networks:
-      - customs-net
+      - trade-net
 
 volumes:
   pgdata:
 
 networks:
-  customs-net:
+  trade-net:
     driver: bridge

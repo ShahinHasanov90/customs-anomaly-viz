@@ -1,4 +1,4 @@
-# Customs Anomaly Visualization
+# Trade Anomaly Visualization
 
 ![R 4.3+](https://img.shields.io/badge/R-4.3%2B-blue.svg)
 ![Shiny](https://img.shields.io/badge/Shiny-1.8%2B-brightgreen.svg)
@@ -6,7 +6,7 @@
 
 ## Overview
 
-Interactive R Shiny dashboard for visualizing trade anomalies in customs data. The application provides multi-dimensional scatter plots, time series anomaly highlighting, geographic risk heatmaps, and drill-down entity analysis to support customs fraud detection and trade risk analytics.
+Interactive R Shiny dashboard for visualizing anomalies in trade data. The application provides multi-dimensional scatter plots, time series anomaly highlighting, geographic risk heatmaps, and drill-down entity analysis to support trade fraud detection and risk analytics.
 
 ## Screenshots
 
@@ -49,8 +49,8 @@ install.packages(c(
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/customs-anomaly-viz.git
-cd customs-anomaly-viz
+git clone https://github.com/your-org/trade-anomaly-viz.git
+cd trade-anomaly-viz
 
 # Run the app
 make run
@@ -67,8 +67,8 @@ Rscript -e "shiny::runApp('app.R', port = 3838)"
 docker-compose up --build
 
 # Or build standalone
-docker build -t customs-anomaly-viz .
-docker run -p 3838:3838 customs-anomaly-viz
+docker build -t trade-anomaly-viz .
+docker run -p 3838:3838 trade-anomaly-viz
 ```
 
 ### Shiny Server
@@ -86,7 +86,7 @@ Rscript -e "testthat::test_dir('tests/testthat')"
 ## Project Structure
 
 ```
-customs-anomaly-viz/
+trade-anomaly-viz/
 ├── app.R                    # Main Shiny application
 ├── R/
 │   ├── data_loader.R        # Data loading and preprocessing

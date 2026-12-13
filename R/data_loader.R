@@ -1,11 +1,11 @@
-#' Data Loading and Preprocessing for Customs Trade Data
+#' Data Loading and Preprocessing for Trade Data
 #'
 #' Functions to load trade data from CSV files and database connections,
 #' and preprocess them for anomaly detection and visualization.
 
 #' Load trade data from a CSV file
 #'
-#' Reads a CSV file containing customs trade declarations and parses
+#' Reads a CSV file containing trade declarations and parses
 #' columns to appropriate types.
 #'
 #' @param file_path Character string. Path to the CSV file.
@@ -38,7 +38,7 @@ load_trade_csv <- function(file_path, col_types = NULL) {
 
 #' Load trade data from a database connection
 #'
-#' Queries a database table for customs trade declarations. Supports any
+#' Queries a database table for trade declarations. Supports any
 #' DBI-compatible database backend.
 #'
 #' @param con A DBI database connection object.

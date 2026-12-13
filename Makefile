@@ -26,11 +26,11 @@ lint:
 
 # Docker build
 docker-build:
-	docker build -t customs-anomaly-viz .
+	docker build -t trade-anomaly-viz .
 
 # Docker run
 docker-run:
-	docker run -p 3838:3838 customs-anomaly-viz
+	docker run -p 3838:3838 trade-anomaly-viz
 
 # Docker compose up
 docker-up:
